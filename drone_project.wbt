@@ -1,0 +1,47 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/FloorLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/BungalowStyleHouse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Dog.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/RoadLine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.17772176592281086 -0.17942251421023875 0.9675859317454726 4.6889800264894745
+  position 0.025810643706525083 6.988152406361386 2.64911222606352
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+FloorLight {
+  translation -1.22 -1.05 -4.92747e-06
+  rotation 1 0 0 4.692820414042842e-06
+  scale 0.5
+}
+Dog {
+  translation 1.21622 0.084847 0.02
+  rotation 0 0 1 2.35619
+  scale 0.5
+}
+BungalowStyleHouse {
+  translation 0 -2.04 0
+  scale 0.1
+}
+RectangleArena {
+  floorSize 5 5
+  floorTileSize 20 20
+}
+RoadLine {
+}
+Crazyflie {
+  hidden linearVelocity_0 1.3499158877135042e-17 1.2571366870761135e-18 1.556480734141675e-17
+  hidden angularVelocity_0 -3.104810683272837e-16 5.806465302298827e-16 -4.2241748278940033e-17
+  translation 0.8735555523290957 1.2384931799907173 0.014980380000000008
+  rotation 2.7724492337748074e-17 -6.934609540131581e-17 -1 1.078522556377369
+}
